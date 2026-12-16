@@ -38,17 +38,25 @@ Maybe you felt your forehead soften. Maybe you felt nothing at all. Both are hon
 
 *The Seeing Hand (AI-generated chiaroscuro study, CC0 1.0): Eastern seeing (darshana) and the Western making hand (manus) brought back into one gesture.*
 
-**The Fourth Beat** is an honest, modern East-West mysticism designed for the analytical, world-building Western mind: scientists, engineers, artists, founders, craftspeople, and sceptics who refuse to amputate their intelligence in order to wake up.
+**The Fourth Beat** is an unapologetic, deep East-West mysticism for the analytical, world-building Western mind: scientists, engineers, artists, founders, craftspeople, and seekers who refuse to surrender their intelligence in order to wake up.
 
-The name holds three worlds at once:
+Rather than whispering apologetically to modern materialism, this handbook reasons directly from the living axioms of the world's contemplative traditions:
 
-1. **The predictive mind**, which expects a fourth beat after three regular taps.
-2. **Music and craft**, where an unplayed beat carries the space that makes rhythm alive.
-3. **The *Mandukya Upanishad*'s *turiya***, literally "the Fourth": the open awareness that underlies waking, dreaming, and deep sleep, which you eventually discover was present during beat one, beat two, beat three, the silence, and your moving hand.
+- **The Universe of Vrittis:** reality is one undivided, unborn consciousness (Brahman) appearing as an idea in motion, composed entirely of *vrittis* (whirlpools of awareness), some subtle (thoughts, intentions, melodies) and some concrete (stones, bodies, ecosystems, code).
+- **Deep time and immortality (reincarnation):** the consciousness behind your soul is unborn and undying (*Katha* 1.2.18). Across deep time and lifetimes, consciousness exploring itself as humanity can become anything that can possibly exist.
+- **The Narrowing (our analogue of *avidya*):** human beings are fundamentally good. All evil, greed, and cruelty arise from *The Narrowing*, when boundless awareness shrinks inside a terrified mortal border and forgets the open sky.
+- **The Groove (our sharper analogue of karma, drawing on Sadhguru):** karma is not cosmic punishment; it is memory and software (*sanchita*, *prarabdha*, *agami*) carved across genetics, soul memory, and every environmental influence you have ever absorbed. Almost all ordinary behaviour is mechanical playback of old grooves; **true free will exists only from consciousness itself**, the moment you lift the needle.
+- **Jiddu Krishnamurti's Pathless Land (Ommen 1929):** *the observer is the observed*, and *psychological time* ("I will become whole tomorrow") is the illusion that keeps the machine spinning. Wholeness is immediate; craft unfolds in clock time.
 
-India calls philosophy *darshana*, seeing. The West became the civilisation of the hand: *manus*, craft, engineering, science, open building. For centuries, Eastern contemplation risked seeing clearly while neglecting the world, and Western action risked building vast power with blind hands driven by fear, status, and scarcity. The Fourth Beat brings seeing and the hand back into one movement.
+![The Groove: a brass stylus lifted cleanly above deep concentric ruts in dark slate and walnut as a glowing golden line curves freely across smooth fresh wood](assets/11-the-groove.jpg)
 
-It is not a secret ancient lineage pretending to be five thousand years old. It is an open 2026 synthesis standing on the shoulders of **Advaita Vedanta and the Upanishads** (carrying special weight as the touchstone of awareness), the **earliest manuscripts of the *Daodejing*** (Guodian bamboo slips c. 300 BCE and Mawangdui silk manuscripts before 168 BCE, acting as a razor to destroy predictive priors), and the vital mutual corrections of **Buddhism and Nagarjuna**, **Kashmiri Shaivism (Abhinavagupta)**, **Sufism (Rumi, Attar, Ibn Arabi)**, **Christian mysticism (Meister Eckhart, Jesus)**, **Plotinus**, **Kitaro Nishida**, and **Martin Buber**.
+*The Groove (AI-generated oil study, CC0 1.0): almost everything we do is mechanical playback from genetic, environmental, and soul karma; free will begins the moment consciousness lifts the needle.*
+
+![The Narrowing and the Immortal Sky: looking out from a dim cramped stone archway onto an immense dawn sky over a calm ocean with a golden sunbeam streaming inward](assets/12-the-narrowing-and-sky.jpg)
+
+*The Narrowing and the Immortal Sky (AI-generated oil study, CC0 1.0): all cruelty comes from avidya, the shrunken border forgetting the boundless sky.*
+
+It is an open 2026 synthesis standing on the shoulders of **Advaita Vedanta and the Upanishads**, the **earliest manuscripts of the *Daodejing*** (Guodian c. 300 BCE and Mawangdui before 168 BCE), **Jiddu Krishnamurti**, **Sadhguru's *Karma***, **Buddhism and Nagarjuna**, **Kashmiri Shaivism (Abhinavagupta)**, **Sufism (Rumi, Attar, Ibn Arabi)**, **Meister Eckhart**, **Plotinus**, **Kitaro Nishida**, and **Martin Buber**.
 
 ---
 
@@ -115,13 +123,14 @@ This repository is a philosophical and contemplative craft, not medical or psych
 
 - [README.nl.md](README.nl.md): Complete Dutch overview (*De Vierde Tel*)
 - [index.html](index.html): Standalone bilingual (English / Nederlands) reading edition with the full gallery of ten artworks, ready for browsers and GitHub Pages
-- [assets/](assets/): Ten cohesive AI-generated museum-style artworks created for this repository (all CC0 1.0 Public Domain):
-  - `01-the-fourth-beat.jpg` (the open fourth space), `02-the-empty-hub.jpg` (*Daodejing* ch. 11), `03-the-seeing-hand.jpg` (East meets West), `04-what-silence-can-build.jpg` (the table of silence), `05-the-mirror-corridor.jpg` (infinite mind reversal), `06-the-two-chariots.jpg` (*Katha* & *Brihadaranyaka*), `07-the-fleeing-deer.jpg` (Abhinavagupta's *rasa*), `08-the-other-chair.jpg` (Buber's *I and Thou*), `09-the-five-movements.jpg` (the five-movement visual compass), and `10-the-open-workshop.jpg` (the shared workshop of science, art, and nature).
+- [assets/](assets/): Fourteen cohesive AI-generated museum-style artworks created for this repository (all CC0 1.0 Public Domain):
+  - `01-the-fourth-beat.jpg` (the open fourth space), `02-the-empty-hub.jpg` (*Daodejing* ch. 11), `03-the-seeing-hand.jpg` (East meets West), `04-what-silence-can-build.jpg` (the table of silence), `05-the-mirror-corridor.jpg` (infinite mind reversal), `06-the-two-chariots.jpg` (*Katha* & *Brihadaranyaka*), `07-the-fleeing-deer.jpg` (Abhinavagupta's *rasa*), `08-the-other-chair.jpg` (Buber's *I and Thou*), `09-the-five-movements.jpg` (the five-movement visual compass), `10-the-open-workshop.jpg` (the shared workshop), `11-the-groove.jpg` (*The Groove* / karma), `12-the-narrowing-and-sky.jpg` (*The Narrowing* / *avidya*), `13-the-pathless-land.jpg` (Krishnamurti, Ommen 1929), and `14-the-vritti-spectrum.jpg` (*The Universe of Vrittis*).
 - [docs/01-destroying-priors-daodejing.md](docs/01-destroying-priors-daodejing.md): The earliest Chinese *Daodejing* (Guodian & Mawangdui) as a destroyer of priors
 - [docs/02-advaita-and-the-reins.md](docs/02-advaita-and-the-reins.md): Advaita Vedanta, the Upanishads, the infinite mind, and the two chariots
 - [docs/03-the-council-of-traditions.md](docs/03-the-council-of-traditions.md): Where the Upanishads meet their mirrors (Buddha, Nagarjuna, Abhinavagupta, Sufism, Eckhart, Plotinus, Nishida, Buber)
 - [docs/04-daily-practice-and-litmus-test.md](docs/04-daily-practice-and-litmus-test.md): Daily craft, The Evening of the Unforeseen, and the 30-day Return log
 - [docs/05-the-unfinished-horizon.md](docs/05-the-unfinished-horizon.md): Open building, technology and nature becoming one, and the closing scene of silence
+- [docs/06-vrittis-karma-avidya-and-krishnamurti.md](docs/06-vrittis-karma-avidya-and-krishnamurti.md): **The Universe of Vrittis**, Brahman and deep time, *The Groove* (Sadhguru's karma & free will from consciousness), *The Narrowing* (*avidya*), Jiddu Krishnamurti, natural human healing, and what this means for the Western mind and the unawakened soul
 - [LICENSE](LICENSE): CC0 1.0 Universal (Public Domain Dedication)
 
 ---

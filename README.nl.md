@@ -38,17 +38,25 @@ Misschien merkte je dat je voorhoofd ontspande. Misschien merkte je helemaal nie
 
 *De Ziende Hand (met AI gegenereerde clair-obscurstudie, CC0 1.0): het oosterse zien (darshana) en de westerse makende hand (manus) samengebracht in één gebaar.*
 
-**De Vierde Tel** is een eerlijke, hedendaagse Oost-Westmystiek gebouwd voor de scherpe, analytische, wereldbouwende westerse mind: wetenschappers, ingenieurs, kunstenaars, ondernemers, vakmensen en sceptici die weigeren hun intelligentie in te leveren om wakker te worden.
+**De Vierde Tel** is een onverschrokken, diepe Oost-Westmystiek voor de scherpe, analytische, wereldbouwende westerse mind: wetenschappers, ingenieurs, kunstenaars, ondernemers, vakmensen en zoekers die weigeren hun intelligentie in te leveren om wakker te worden.
 
-De naam verbindt drie werelden tegelijk:
+In plaats van verontschuldigend te fluisteren tegen het moderne materialisme, redeneert dit handboek rechtstreeks vanuit het levende fundament van de mystieke tradities:
 
-1. **De voorspellende mind**, die na drie regelmatige tikken een vierde verwacht.
-2. **Muziek en vakmanschap**, waarin een ongespeelde tel de ruimte draagt die ritme levend maakt.
-3. **De *Mandukya Upanishad* en *turiya***, letterlijk "het Vierde": in de klassieke Advaita-lezing het open gewaarzijn onder waken, dromen en diepe slaap, waarvan je later ontdekt dat het al aanwezig was bij tel één, tel twee, tel drie, de stilte en je bewegende hand.
+- **Het universum van vritti's:** de werkelijkheid is één ongedeeld, ongeboren bewustzijn (Brahman) dat verschijnt als een levend idee in beweging, volledig opgebouwd uit *vritti's* (wervelingen van bewustzijn), sommige subtiel (gedachten, intenties, melodieën) en andere concreet (stenen, lichamen, ecosystemen, code).
+- **Diepe tijd en onsterfelijkheid (reïncarnatie):** het bewustzijn achter je ziel is ongeboren en onsterfelijk (*Katha* 1.2.18). Over een lang genoege tijd en levens heen kan bewustzijn dat zichzelf via de mensheid verkent alles worden wat er maar kan bestaan.
+- **De Vernauwing (ons analoog voor *avidya*):** mensen zijn fundamenteel goed. Al het kwaad, hebzucht en wreedheid komen voort uit *De Vernauwing*, wanneer grenzeloos bewustzijn inkrimpt achter een bange sterfelijke grens en de open hemel vergeet.
+- **De Groef (ons scherpere analoog voor karma, gegrond in Sadhguru):** karma is geen kosmische straf; het is geheugen en software (*sanchita*, *prarabdha*, *agami*) gekerfd door genetica, zielsherinnering en alle omgevingsinvloeden waaraan je ooit bent blootgesteld. Vrijwel al het gewone menselijke gedrag is mechanisch afspelen van oude groeven; **echte vrije wil bestaat uitsluitend vanuit bewustzijn zelf**, op het moment dat je de naald optilt.
+- **Jiddu Krishnamurti's padloze land (Ommen 1929):** *de waarnemer is het waargenomene*, en *psychologische tijd* ("morgen word ik heel") is de illusie die de machine laat draaien. Innerlijke heelheid is onmiddellijk; vakmanschap ontvouwt zich in kloktijd.
 
-India noemt filosofie *darshana*, zien. Het Westen werd de beschaving van de hand: *manus*, maakcultuur, techniek, wetenschap, open bouwen. Eeuwenlang liep het Oosten het risico helder te zien en de wereld te verwaarlozen, en het Westen het risico bergen macht te bouwen met blinde handen vol angst, status en schaarste. De Vierde Tel brengt zien en hand terug in één beweging.
+![De Groef: een messing naald opgetild boven diepe cirkelvormige groeven in donker leisteen en walnoot terwijl een gouden nieuwe lijn vrij over licht hout buigt](assets/11-the-groove.jpg)
 
-Zij is geen geheime oertraditie die doet alsof ze vijfduizend jaar oud is. Zij is een open synthese uit 2026 op de schouders van **Advaita Vedanta en de Upanishads** (met bijzonder gewicht als toetssteen van bewustzijn), de **oudste handschriften van de *Daodejing*** (bamboestroken uit Guodian rond 300 v.Chr. en zijden handschriften uit Mawangdui van vóór 168 v.Chr., als scheermes om voorspellende aannames of priors te vernietigen), en de noodzakelijke wederzijdse aanvullingen van **het boeddhisme en Nagarjuna**, **het Kasjmierse shaivisme (Abhinavagupta)**, **het soefisme (Rumi, Attar, Ibn Arabi)**, **christelijke mystiek (Meister Eckhart, Jezus)**, **Plotinus**, **Kitaro Nishida** en **Martin Buber**.
+*De Groef (met AI gegenereerde olieverfstudie, CC0 1.0): bijna alles wat we doen is mechanisch afspelen van genetisch, omgevings- en zielekarma; vrije wil begint zodra bewustzijn de naald optilt.*
+
+![De Vernauwing en de Onsterfelijke Hemel: uitkijkend vanuit een donkere stenen boog op een oneindige dageraad boven een stille oceaan met één gouden lichtstraal naar binnen](assets/12-the-narrowing-and-sky.jpg)
+
+*De Vernauwing en de Onsterfelijke Hemel (met AI gegenereerde olieverfstudie, CC0 1.0): al het kwaad komt uit avidya, de gekrompen grens die de open hemel vergeet.*
+
+Zij is een open synthese uit 2026 op de schouders van **Advaita Vedanta en de Upanishads**, de **oudste handschriften van de *Daodejing*** (Guodian ca. 300 v.Chr. en Mawangdui vóór 168 v.Chr.), **Jiddu Krishnamurti**, **Sadhguru's *Karma***, **het boeddhisme en Nagarjuna**, **het Kasjmierse shaivisme (Abhinavagupta)**, **het soefisme (Rumi, Attar, Ibn Arabi)**, **Meister Eckhart**, **Plotinus**, **Kitaro Nishida** en **Martin Buber**.
 
 ---
 
@@ -115,13 +123,14 @@ Deze repository is een filosofisch en contemplatief ambacht, geen medische of ps
 
 - [README.md](README.md): Volledig Engels overzicht (*The Fourth Beat*)
 - [index.html](index.html): Zelfstandige tweetalige (Engels / Nederlands) leeseditie met de volledige galerij van tien kunstwerken, direct klaar voor browsers en GitHub Pages
-- [assets/](assets/): Tien samenhangende met AI gegenereerde kunstwerken gemaakt voor deze repository (allemaal CC0 1.0 Publiek Domein):
-  - `01-the-fourth-beat.jpg` (de open vierde ruimte), `02-the-empty-hub.jpg` (*Daodejing* hst. 11), `03-the-seeing-hand.jpg` (Oost en West in één gebaar), `04-what-silence-can-build.jpg` (de tafel van de stilte), `05-the-mirror-corridor.jpg` (de spiegelgang van de oneindige mind), `06-the-two-chariots.jpg` (*Katha* & *Brihadaranyaka*), `07-the-fleeing-deer.jpg` (Abhinavagupta's *rasa*), `08-the-other-chair.jpg` (Bubers *Ik en Gij*), `09-the-five-movements.jpg` (het visuele kompas van de vijf bewegingen) en `10-the-open-workshop.jpg` (de gedeelde werkplaats van wetenschap, kunst en natuur).
+- [assets/](assets/): Veertien samenhangende met AI gegenereerde kunstwerken gemaakt voor deze repository (allemaal CC0 1.0 Publiek Domein):
+  - `01-the-fourth-beat.jpg` (de open vierde ruimte), `02-the-empty-hub.jpg` (*Daodejing* hst. 11), `03-the-seeing-hand.jpg` (Oost en West in één gebaar), `04-what-silence-can-build.jpg` (de tafel van de stilte), `05-the-mirror-corridor.jpg` (de spiegelgang), `06-the-two-chariots.jpg` (*Katha* & *Brihadaranyaka*), `07-the-fleeing-deer.jpg` (Abhinavagupta's *rasa*), `08-the-other-chair.jpg` (Bubers *Ik en Gij*), `09-the-five-movements.jpg` (het visuele kompas), `10-the-open-workshop.jpg` (de gedeelde werkplaats), `11-the-groove.jpg` (*De Groef* / karma), `12-the-narrowing-and-sky.jpg` (*De Vernauwing* / *avidya*), `13-the-pathless-land.jpg` (Krishnamurti, Ommen 1929) en `14-the-vritti-spectrum.jpg` (*Het universum van vritti's*).
 - [docs/01-destroying-priors-daodejing.md](docs/01-destroying-priors-daodejing.md): Engelstalige verdieping over de oudste handschriften van de *Daodejing* (Guodian & Mawangdui)
 - [docs/02-advaita-and-the-reins.md](docs/02-advaita-and-the-reins.md): Engelstalige verdieping over Advaita Vedanta, de Upanishads, de oneindige mind en de twee wagens
 - [docs/03-the-council-of-traditions.md](docs/03-the-council-of-traditions.md): Engelstalige verdieping over de raad van tradities (Boeddha, Nagarjuna, Abhinavagupta, soefisme, Eckhart, Plotinus, Nishida, Buber)
 - [docs/04-daily-practice-and-litmus-test.md](docs/04-daily-practice-and-litmus-test.md): Engelstalige verdieping over dagelijkse praktijk, De Avond van het Onvoorziene en het dertigdagen-logboek
 - [docs/05-the-unfinished-horizon.md](docs/05-the-unfinished-horizon.md): Engelstalige verdieping over open bouwen, technologie en natuur die één worden, en de slotscène van de stilte
+- [docs/06-vrittis-karma-avidya-and-krishnamurti.md](docs/06-vrittis-karma-avidya-and-krishnamurti.md): **Het universum van vritti's**, Brahman en diepe tijd, *De Groef* (Sadhguru's karmaleer & vrije wil vanuit bewustzijn), *De Vernauwing* (*avidya*), Jiddu Krishnamurti, natuurlijk herstel en wat dit betekent voor de westerse mens en de nog niet verlichte ziel (EN)
 - [LICENSE](LICENSE): CC0 1.0 Universal (Publiek Domein)
 
 ---
