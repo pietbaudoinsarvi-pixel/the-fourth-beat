@@ -1,5 +1,9 @@
 # 03. The Council of Traditions: Where the Upanishads Meet Their Mirrors
 
+![The Seeing Hand: an open human hand in warm chiaroscuro holding a quiet sphere of morning light](../assets/03-the-seeing-hand.jpg)
+
+*The Seeing Hand (AI-generated oil study, CC0 1.0): seeing that ends in an open hand.*
+
 Advaita Vedanta and the Upanishads remain our deepest touchstone for the sovereignty of awareness. Yet every great tradition carries shadows when read in isolation. The Fourth Beat treats the world's sacred traditions not as a bland soup where everything means the same thing, but as a living council where each voice repairs a real temptation in the others.
 
 ---

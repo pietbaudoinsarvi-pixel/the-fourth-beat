@@ -2,6 +2,10 @@
 
 *The Fourth Beat: een nieuwe open-source mystiek voor mensen die bouwen.*
 
+![De Vierde Tel: drie verticale penseelstreken in goud en terracotta op diep indigo die openen in een wijde lichtende beenwitte ruimte](assets/01-the-fourth-beat.jpg)
+
+*De Vierde Tel (met AI gegenereerde olie- en mineraalpigmentstudie, CC0 1.0): drie afgemeten streken zetten een ritme neer, en de open vierde ruimte draagt de stilte waarin bewustzijn wakker wordt.*
+
 > In het diepst van wat je bent, ontbreekt je niets. Als mensheid zijn we nog maar net begonnen.
 >
 > Zien dat niet in een hand eindigt, is niet af. Een hand die niet ziet, is gevaarlijk.
@@ -30,6 +34,10 @@ Misschien merkte je dat je voorhoofd ontspande. Misschien merkte je helemaal nie
 
 ## Wat dit is
 
+![De Ziende Hand: een open menselijke hand in warm terracotta clair-obscur onder een stille bol ochtendlicht tegen nachtblauw indigo](assets/03-the-seeing-hand.jpg)
+
+*De Ziende Hand (met AI gegenereerde clair-obscurstudie, CC0 1.0): het oosterse zien (darshana) en de westerse makende hand (manus) samengebracht in één gebaar.*
+
 **De Vierde Tel** is een eerlijke, hedendaagse Oost-Westmystiek gebouwd voor de scherpe, analytische, wereldbouwende westerse mind: wetenschappers, ingenieurs, kunstenaars, ondernemers, vakmensen en sceptici die weigeren hun intelligentie in te leveren om wakker te worden.
 
 De naam verbindt drie werelden tegelijk:
@@ -45,6 +53,10 @@ Zij is geen geheime oertraditie die doet alsof ze vijfduizend jaar oud is. Zij i
 ---
 
 ## Vijf bewegingen (en een zesde in stilte)
+
+![De Lege Naaf: fijne inkt- en bronzen spaken rond een volkomen leeg lichtend midden op handgeschept Xuan-papier](assets/02-the-empty-hub.jpg)
+
+*De Lege Naaf (met AI gegenereerde inktstudie naar Mawangdui Daodejing hoofdstuk 11, CC0 1.0): dertig spaken delen één naaf, en waar zij leeg is ligt het nut van het wiel.*
 
 1. **Hoor (損, de prior aftrekken).** Betrap wat je geest aan de werkelijkheid toevoegt voordat die er is. Trek elke dag één vanzelfsprekendheid af (Guodian *Daodejing* hst. 48; Nagarjuna MMK 13.8). Weiger zelfs de conclusie "ik ben zuiver bewustzijn" als trofee mee de dag in te nemen.
 2. **Rust (至虛 · *turiya*, de lege naaf bewaken).** Rust in het open gewaarzijn waarin gedachten, geluiden en gevoelens verschijnen, zoals de holle naaf van een wiel (Mawangdui *Daodejing* hst. 11; Guodian hst. 16; *Mandukya Upanishad* v. 7; Eckharts kleurloze oog).
@@ -89,8 +101,13 @@ Deze repository is een filosofisch en contemplatief ambacht, geen medische of ps
 
 ## In deze repository
 
+![Wat stilte kan bouwen: een verweerde eiken eettafel verlicht door één warme kaars met houten stoelen bij een schemerend raam](assets/04-what-silence-can-build.jpg)
+
+*Wat stilte kan bouwen (met AI gegenereerde Hollandse clair-obscurstudie voor hoofdstuk 05, CC0 1.0): de lange houten tafel waar techniek een stap terug doet zodat menselijke stilte en lachen kunnen ademen.*
+
 - [README.md](README.md): Volledig Engels overzicht (*The Fourth Beat*)
-- [index.html](index.html): Zelfstandige tweetalige (Engels / Nederlands) leeseditie voor browsers en GitHub Pages
+- [index.html](index.html): Zelfstandige tweetalige (Engels / Nederlands) leeseditie met alle vier de kunstwerken, direct klaar voor browsers en GitHub Pages
+- [assets/](assets/): Vier met AI gegenereerde kunstwerken gemaakt voor deze repository (allemaal CC0 1.0 Publiek Domein)
 - [docs/01-destroying-priors-daodejing.md](docs/01-destroying-priors-daodejing.md): Engelstalige verdieping over de oudste handschriften van de *Daodejing* (Guodian & Mawangdui)
 - [docs/02-advaita-and-the-reins.md](docs/02-advaita-and-the-reins.md): Engelstalige verdieping over Advaita Vedanta, de Upanishads, de oneindige mind en de twee wagens
 - [docs/03-the-council-of-traditions.md](docs/03-the-council-of-traditions.md): Engelstalige verdieping over de raad van tradities (Boeddha, Nagarjuna, Abhinavagupta, soefisme, Eckhart, Plotinus, Nishida, Buber)

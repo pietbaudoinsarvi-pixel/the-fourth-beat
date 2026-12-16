@@ -1,5 +1,9 @@
 # 02. Advaita Vedanta, the Infinite Mind, and the Two Chariots
 
+![The Fourth Beat: three resonant vertical brushstrokes opening into a vast luminous expanse](../assets/01-the-fourth-beat.jpg)
+
+*The Fourth Beat (AI-generated pigment study, CC0 1.0): waking, dreaming, and deep sleep resting inside the open sky of turiya.*
+
 Once predictive priors loosen their grip, the Western mind faces its most fertile question: **what is it that just watched those assumptions dissolve?**
 
 Here **Advaita Vedanta and the Upanishads** carry special weight as the touchstone of The Fourth Beat.

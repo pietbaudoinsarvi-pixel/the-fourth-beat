@@ -1,5 +1,9 @@
 # 01. Destroying Priors: The Earliest Chinese Daodejing
 
+![The Empty Hub: slender ink and bronze spokes around a completely empty luminous centre on handmade paper](../assets/02-the-empty-hub.jpg)
+
+*The Empty Hub (AI-generated ink study, CC0 1.0): thirty spokes share one hub; where it is empty lies the use of the chariot.*
+
 A sharp analytical mind runs ahead of reality. Before someone finishes a sentence, you already know their point. Before you inspect a problem closely, you already know its diagnosis. Before an experience even begins, you already hold a model of what it ought to yield.
 
 Those predictive models (your *priors*) make engineering, medicine, and civilisation possible. Yet when their authority goes unquestioned, you stop meeting reality and begin meeting only your own predictions.

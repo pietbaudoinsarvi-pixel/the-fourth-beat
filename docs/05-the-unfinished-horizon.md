@@ -1,5 +1,9 @@
 # 05. The Unfinished Horizon: What Silence Can Build
 
+![What Silence Can Build: a long oak table illuminated by a single warm candle beneath a twilight window](../assets/04-what-silence-can-build.jpg)
+
+*What Silence Can Build (AI-generated Dutch chiaroscuro study, CC0 1.0): a wooden table, a single candle, a twilight branch outside, and room for silence.*
+
 > At the root of what you are, nothing is missing. As humanity, we have only just begun.
 
 When a human being stops spending eighty percent of their life force defending a fragile story about who they are, an extraordinary question opens up: **what is all that liberated energy for?**

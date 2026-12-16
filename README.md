@@ -2,6 +2,10 @@
 
 *De Vierde Tel: a new open-source mysticism for people who build.*
 
+![The Fourth Beat: three resonant vertical brushstrokes of gold and terracotta on deep indigo opening into a vast luminous bone-white expanse](assets/01-the-fourth-beat.jpg)
+
+*The Fourth Beat (AI-generated oil-and-mineral-pigment study, CC0 1.0): three measured strokes establish a rhythm, and the open fourth expanse holds the stillness in which awareness wakes up.*
+
 > At the root of what you are, nothing is missing. As humanity, we have only just begun.
 >
 > Seeing that does not end in a hand is unfinished. A hand that does not see is dangerous.
@@ -30,6 +34,10 @@ Maybe you felt your forehead soften. Maybe you felt nothing at all. Both are hon
 
 ## What this is
 
+![The Seeing Hand: a sculpted open human hand in warm terracotta chiaroscuro beneath a quiet sphere of morning light against midnight indigo](assets/03-the-seeing-hand.jpg)
+
+*The Seeing Hand (AI-generated chiaroscuro study, CC0 1.0): Eastern seeing (darshana) and the Western making hand (manus) brought back into one gesture.*
+
 **The Fourth Beat** is an honest, modern East-West mysticism designed for the analytical, world-building Western mind: scientists, engineers, artists, founders, craftspeople, and sceptics who refuse to amputate their intelligence in order to wake up.
 
 The name holds three worlds at once:
@@ -45,6 +53,10 @@ It is not a secret ancient lineage pretending to be five thousand years old. It 
 ---
 
 ## Five movements (and a sixth in silence)
+
+![The Empty Hub: slender ink and bronze spokes converging around a completely empty luminous centre on handmade Xuan paper](assets/02-the-empty-hub.jpg)
+
+*The Empty Hub (AI-generated sumi-ink study after Mawangdui Daodejing chapter 11, CC0 1.0): thirty spokes share one hub, and where it is empty lies the use of the wheel.*
 
 1. **Hear (損, subtracting the prior).** Catch what your mind adds to reality before reality arrives. Subtract one assumption each day (Guodian *Daodejing* ch. 48; Nagarjuna MMK 13.8). Refuse to carry even "I am pure awareness" out the door as a badge.
 2. **Rest (至虛 · *turiya*, guarding the empty hub).** Rest in the open awareness in which thoughts, sounds, and feelings appear, like the hollow hub of a wheel (Mawangdui *Daodejing* ch. 11; Guodian ch. 16; *Mandukya Upanishad* v. 7; Eckhart's colourless eye).
@@ -89,8 +101,13 @@ This repository is a philosophical and contemplative craft, not medical or psych
 
 ## Inside this repository
 
+![What Silence Can Build: a weathered oak dinner table lit by a single warm candle surrounded by wooden chairs beside a twilight window](assets/04-what-silence-can-build.jpg)
+
+*What Silence Can Build (AI-generated Dutch chiaroscuro study for chapter 05, CC0 1.0): the open wooden table where technology steps back so human silence and laughter can breathe.*
+
 - [README.nl.md](README.nl.md): Complete Dutch overview (*De Vierde Tel*)
-- [index.html](index.html): Standalone bilingual (English / Nederlands) reading edition ready for browsers and GitHub Pages
+- [index.html](index.html): Standalone bilingual (English / Nederlands) reading edition with all four artworks, ready for browsers and GitHub Pages
+- [assets/](assets/): Four AI-generated museum-style artworks created for this repository (all CC0 1.0 Public Domain)
 - [docs/01-destroying-priors-daodejing.md](docs/01-destroying-priors-daodejing.md): The earliest Chinese *Daodejing* (Guodian & Mawangdui) as a destroyer of priors
 - [docs/02-advaita-and-the-reins.md](docs/02-advaita-and-the-reins.md): Advaita Vedanta, the Upanishads, the infinite mind, and the two chariots
 - [docs/03-the-council-of-traditions.md](docs/03-the-council-of-traditions.md): Where the Upanishads meet their mirrors (Buddha, Nagarjuna, Abhinavagupta, Sufism, Eckhart, Plotinus, Nishida, Buber)
