@@ -10,7 +10,7 @@ In the *Anattalakkhana Sutta* (SN 22.59), the Buddha inspects five layers of exp
 
 His direct question to Advaita is razor-sharp: *You discovered you are not your thoughts. How do you know the immortal witness you found next is not one more thought?*
 
-Remarkably, the *Kena Upanishad* (2.3) agrees: it is known by the one who does not think he knows it; whoever thinks he knows it, knows it not. And in the second century CE, the Buddhist philosopher **Nagarjuna** (*Mulamadhyamakakarika* 13.8) diagnosed the deadliest form of reification at the very peak of spiritual practice: emptiness is the medicine for every fixed view, and whoever turns emptiness itself into a view is called *incurable*.
+Remarkably, the *Kena Upanishad* (2.3) agrees: it is known by the one who does not think he knows it; whoever thinks he knows it, knows it not. And in the second century CE, the Buddhist philosopher **Nagarjuna** (*Mulamadhyamakakarika* 13.8) diagnosed the deadliest form of reification at the very peak of spiritual practice: the Victors taught, he reports, that emptiness is the relinquishing of all views, and whoever turns emptiness itself into a view is called *incurable*.
 
 **What this repairs:** It stops "I am pure awareness" from becoming a shinier ego sitting on a taller throne.
 
@@ -23,7 +23,7 @@ In the *Brihadaranyaka Upanishad* (2.4 and 4.5), Yajnavalkya answers his wife Ma
 Even the *Isha Upanishad* (verse 9) already warned that those who worship only ignorance enter darkness, while those who indulge only in isolated knowledge enter a deeper darkness still.
 
 - **Zen** completes the arc with the tenth ox-herding picture: after awakening, the sage walks back into the dusty marketplace with open hands.
-- **Meister Eckhart** (whose colourless eye can receive every colour only because it clings to none of its own) scandalised medieval Europe by placing practical Martha above contemplative Mary. If you were caught in the rapture of Saint Paul and knew a sick person needed a bowl of soup, Eckhart said, leave the rapture immediately and bring the soup.
+- **Meister Eckhart** (whose colourless eye can receive every colour only because it clings to none of its own) placed practical Martha above contemplative Mary in Sermon 86, and wrote in his *Talks of Instruction* that if you were caught in the rapture of Saint Paul and knew a sick person needed a bowl of soup, you should leave the rapture immediately and bring the soup.
 - **Kitaro Nishida** added a crucial modern insight: we do not merely know by standing back and watching; we see by acting and making (*acting-intuition*) within *basho*, the open place where subject and object arise.
 
 **What this repairs:** It closes the escape hatch of world-denial.
@@ -32,7 +32,7 @@ Even the *Isha Upanishad* (verse 9) already warned that those who worship only i
 
 ## 3. Abhinavagupta and Kashmiri Shaivism: emotion as creative power
 
-In fifth-century Sanskrit drama (*Shakuntala* 1.7), a deer flees a royal chariot with its neck twisted back in terror and half-chewed grass falling from its open mouth. Reading that verse five hundred years later in Kashmir, **Abhinavagupta** felt his own heart race and asked a question missing from every clinical checklist:
+In fifth-century Sanskrit drama (*Shakuntala* 1.7), a deer flees a royal chariot with its neck twisted back in terror and half-chewed grass falling from its open mouth. Five hundred years later in Kashmir, **Abhinavagupta** analyses that verse to ask why a spectator's heart can race with terror when nothing is hunting the spectator:
 
 *What is fear, once it is no longer about you?*
 
@@ -47,7 +47,7 @@ When personal survival panic loosens, terror transforms into *bhayanaka rasa*, l
 - **Jalal al-Din Rumi** opens the *Masnavi* with a hollow reed flute crying over its separation from the reed bed. Longing is not a defect to sedate; it is the compass of love. Notice too how the hollow reed echoes *Daodejing* chapter 11: it sings precisely because its centre is empty.
 - **Farid al-Din Attar** sends thousands of birds through seven valleys seeking their king, the Simurgh. Thirty scarred survivors arrive and realise *si murgh* means thirty birds: the seeker discovers the Beloved in their own mirror.
 - **Ibn Arabi** teaches that the awakened heart becomes receptive to every form without imprisoning reality inside any single shape.
-- **Plotinus** (*Enneads* I.6.9) urges the seeker to work on himself like a sculptor chipping away excess stone until beauty shines forth, and closes *Enneads* V.3.17 with two bare words: *take away everything*.
+- **Plotinus** (*Ennead* I.6.9) urges the seeker to work on himself like a sculptor chipping away excess stone until beauty shines forth, and closes *Ennead* V.3 with two bare Greek words: *aphele panta*, take away everything.
 
 **What this repairs:** It keeps warmth, devotion, longing, and artistic discipline alive at the core of inquiry.
 
@@ -55,7 +55,7 @@ When personal survival panic loosens, terror transforms into *bhayanaka rasa*, l
 
 ## 5. Martin Buber and Jesus: the irreducible human in the other chair
 
-In the late autumn of 1914, **Martin Buber** rose from an hour of religious ecstasy and received a young visitor he did not know. Buber was polite and answered every spoken question, yet missed the desperate unspoken question underneath because part of him was still lingering in his morning rapture. Soon afterward, he learned the young man had gone to the front and died in the war. Buber never trusted solitary mystical highs again: *"I possess nothing but the everyday out of which I am never taken."*
+One forenoon, after a morning of intense religious enthusiasm, **Martin Buber** received a young visitor he did not know. Buber was polite and answered every spoken question, yet missed the desperate unspoken question underneath because part of him was still lingering in his morning rapture. Soon afterward, he learned the young man had gone to the front and died in the war. Buber never trusted solitary mystical highs again: *"I have given up the 'religious' which is nothing but the exception, extraction, exaltation, ecstasy; or it has given me up. I possess nothing but the everyday out of which I am never taken."*
 
 Notice that even Advaita's most celebrated sentence, *Tat tvam asi* ("You are That", *Chandogya Upanishad* 6.8 to 6.16), was spoken nine times by a father to his son across a small human distance, to a living face. And when **Jesus** met a blind man outside Jericho (Mark 10:51), he did not lecture him on unity. He asked: *"What do you want me to do for you?"*
 

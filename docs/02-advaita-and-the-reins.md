@@ -54,9 +54,9 @@ You thought your freedom lay merely in learning how to drive the chariot. Then y
 
 ## 4. Turiya: the Fourth behind every beat
 
-The *Mandukya Upanishad* (verse 7) does not catalogue three hundred varieties of waking distress. It asks you to inspect last night. You were awake, you dreamed, and you fell into dreamless sleep. All three states arrived and vanished. Yet something intact and unhurried witnessed all three without being stained by any of them: **turiya**, literally *the Fourth*.
+The *Mandukya Upanishad* (verse 7) does not catalogue three hundred varieties of waking distress. It points through stark negations beyond waking, dreaming, and dreamless sleep to **turiya**, literally *the Fourth*.
 
-In Advaita Vedanta, *turiya* is not a special state you visit on weekends. It is the open sky in which waking, dreaming, and sleeping occur, whose nature is *sat-chit-ananda* (being, consciousness, and fullness beyond circumstance).
+In Advaita Vedanta's classic reading of that verse, *turiya* is not a special state you visit on weekends. It is the ever-present open sky in which waking, dreaming, and sleeping arise and vanish, whose nature is *sat-chit-ananda* (being, consciousness, and fullness beyond circumstance).
 
 And notice the sentence that keeps sovereignty honest:
 

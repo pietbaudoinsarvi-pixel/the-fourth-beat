@@ -30,17 +30,17 @@ Misschien merkte je dat je voorhoofd ontspande. Misschien merkte je helemaal nie
 
 ## Wat dit is
 
-**De Vierde Tel** is een eerlijke, hedendaagse Oost-Westsynthese gebouwd voor de scherpe, analytische, wereldbouwende westerse geest: wetenschappers, ingenieurs, kunstenaars, ondernemers, vakmensen en sceptici die weigeren hun intelligentie in te leveren om wakker te worden.
+**De Vierde Tel** is een eerlijke, hedendaagse Oost-Westmystiek gebouwd voor de scherpe, analytische, wereldbouwende westerse mind: wetenschappers, ingenieurs, kunstenaars, ondernemers, vakmensen en sceptici die weigeren hun intelligentie in te leveren om wakker te worden.
 
 De naam verbindt drie werelden tegelijk:
 
-1. **De voorspellende geest**, die na drie regelmatige tikken een vierde verwacht.
+1. **De voorspellende mind**, die na drie regelmatige tikken een vierde verwacht.
 2. **Muziek en vakmanschap**, waarin een ongespeelde tel de ruimte draagt die ritme levend maakt.
-3. **De *Mandukya Upanishad* en *turiya***, letterlijk "het Vierde": het open gewaarzijn onder waken, dromen en diepe slaap, waarvan je later ontdekt dat het al aanwezig was bij tel één, tel twee, tel drie, de stilte en je bewegende hand.
+3. **De *Mandukya Upanishad* en *turiya***, letterlijk "het Vierde": in de klassieke Advaita-lezing het open gewaarzijn onder waken, dromen en diepe slaap, waarvan je later ontdekt dat het al aanwezig was bij tel één, tel twee, tel drie, de stilte en je bewegende hand.
 
-India noemt filosofie *darshana*, zien. Het Westen werd de beschaving van de hand: *manus*, manufactuur, techniek, wetenschap, open bouwen. Eeuwenlang liep het Oosten het risico helder te zien en de wereld te verwaarlozen, en het Westen het risico bergen macht te bouwen met blinde handen vol angst, status en schaarste. De Vierde Tel brengt zien en hand terug in één beweging.
+India noemt filosofie *darshana*, zien. Het Westen werd de beschaving van de hand: *manus*, maakcultuur, techniek, wetenschap, open bouwen. Eeuwenlang liep het Oosten het risico helder te zien en de wereld te verwaarlozen, en het Westen het risico bergen macht te bouwen met blinde handen vol angst, status en schaarste. De Vierde Tel brengt zien en hand terug in één beweging.
 
-Zij is geen geheime oersekte die doet alsof ze vijfduizend jaar oud is. Zij is een open synthese uit 2026 op de schouders van **Advaita Vedanta en de Upanishads** (met bijzonder gewicht als toetssteen van bewustzijn), de **oudste Chinese *Daodejing*** (bamboestroken uit Guodian rond 300 v.Chr. en zijden handschriften uit Mawangdui van vóór 168 v.Chr., als scheermes om voorspellende priors te vernietigen), en de noodzakelijke wederzijdse aanvullingen van **het boeddhisme en Nagarjuna**, **het Kasjmierse shaivisme (Abhinavagupta)**, **het soefisme (Rumi, Attar, Ibn Arabi)**, **christelijke mystiek (Meister Eckhart, Jezus)**, **Plotinus**, **Kitaro Nishida** en **Martin Buber**.
+Zij is geen geheime oertraditie die doet alsof ze vijfduizend jaar oud is. Zij is een open synthese uit 2026 op de schouders van **Advaita Vedanta en de Upanishads** (met bijzonder gewicht als toetssteen van bewustzijn), de **oudste handschriften van de *Daodejing*** (bamboestroken uit Guodian rond 300 v.Chr. en zijden handschriften uit Mawangdui van vóór 168 v.Chr., als scheermes om voorspellende aannames of priors te vernietigen), en de noodzakelijke wederzijdse aanvullingen van **het boeddhisme en Nagarjuna**, **het Kasjmierse shaivisme (Abhinavagupta)**, **het soefisme (Rumi, Attar, Ibn Arabi)**, **christelijke mystiek (Meister Eckhart, Jezus)**, **Plotinus**, **Kitaro Nishida** en **Martin Buber**.
 
 ---
 
@@ -66,24 +66,24 @@ Mystieke zekerheid, scherp intellect en moderne technologie vormen samen de geva
 
 ---
 
-## De lakmoesproef: De Terugkeer
+## De praktische proef: De Terugkeer
 
 Omdat de mind elk zelfrapport over verlichting kan fabriceren, legt De Vierde Tel haar proef buiten je hoofd:
 
-1. Kies vooraf het wekelijkse moment dat je betrouwbaar uit je handen en uit je gezicht trekt (een spannend gesprek, een boze klant, rode cijfers).
-2. Merk hoe lang het duurt voordat je aandacht echt terug is in je werk en bij de mens tegenover je.
-3. Oefen dertig dagen en meet opnieuw.
-4. Laat de ander oordelen, niet jijzelf.
+1. Kies het wekelijkse moment waarop je telkens weer het contact met je werk en de ander verliest (een spannend gesprek, een boze klant, rode cijfers).
+2. Vraag iemand die je op dat moment rechtstreeks meemaakt om te letten op hoelang het duurt voordat je aandacht echt terug is in je werk en bij de mens tegenover je (nulmeting op dag 1).
+3. Oefen dertig dagen (vier wekelijkse metingen) en laat dezelfde getuige opnieuw observeren.
+4. Laat de ander zowel dag 1 als dag 30 beoordelen, niet jijzelf.
 
-- **Korter, en de ander voelt je warmte:** het werkt.
-- **Niet korter:** het werkt voor jou niet; zeg dat openlijk.
+- **Korter, en de ander voelt je warmte:** een echt teken van vooruitgang.
+- **Niet korter:** voor jou hielp het niet; zeg dat openlijk.
 - **Korter, maar koeler:** gezakt, want verdoving is geen vrijheid.
 
 ---
 
 ## Klinische veiligheid en eerlijkheid
 
-Deze repository is een filosofisch en contemplatief ambacht, geen medische of psychologische behandeling. Acute psychose, ernstig trauma of suïcidaliteit vereisen tijdige deskundige zorg. Ook meditatie en contemplatieve oefening kennen gedocumenteerde bijwerkingen, zoals depersonalisatie en ontregeling (Lindahl e.a., 2017). Klinische diagnostiek terugzetten op haar juiste, bescheiden plek betekent nooit echte menselijke zorg verwaarlozen.
+Deze repository is een filosofisch en contemplatief ambacht, geen medische of psychologische behandeling. Stop een oefening direct zodra ontregeling of paniek optreedt. Zoek bij acute crisis, psychose, ernstig trauma of suïcidaliteit direct professionele hulp of bel bij onmiddellijk gevaar de lokale hulpdiensten. Ook meditatie en contemplatieve oefening kennen gedocumenteerde bijwerkingen, zoals depersonalisatie en ontregeling (Lindahl e.a., 2017, PMID 28542181). Klinische diagnostiek terugzetten op haar juiste, bescheiden plek betekent nooit echte menselijke zorg verwaarlozen.
 
 ---
 
@@ -91,11 +91,11 @@ Deze repository is een filosofisch en contemplatief ambacht, geen medische of ps
 
 - [README.md](README.md): Volledig Engels overzicht (*The Fourth Beat*)
 - [index.html](index.html): Zelfstandige tweetalige (Engels / Nederlands) leeseditie voor browsers en GitHub Pages
-- [docs/01-destroying-priors-daodejing.md](docs/01-destroying-priors-daodejing.md): De oudste Chinese *Daodejing* (Guodian & Mawangdui) als prior-vernietiger
-- [docs/02-advaita-and-the-reins.md](docs/02-advaita-and-the-reins.md): Advaita Vedanta, de Upanishads, de oneindige mind en de twee wagens
-- [docs/03-the-council-of-traditions.md](docs/03-the-council-of-traditions.md): Waar de Upanishads hun spiegels ontmoeten (Boeddha, Nagarjuna, Abhinavagupta, soefisme, Eckhart, Plotinus, Nishida, Buber)
-- [docs/04-daily-practice-and-litmus-test.md](docs/04-daily-practice-and-litmus-test.md): Dagelijkse praktijk, De Avond van het Onvoorziene en het dertigdagen-logboek van De Terugkeer
-- [docs/05-the-unfinished-horizon.md](docs/05-the-unfinished-horizon.md): Open bouwen, technologie en natuur die één worden, en de slotscène van de stilte
+- [docs/01-destroying-priors-daodejing.md](docs/01-destroying-priors-daodejing.md): Engelstalige verdieping over de oudste handschriften van de *Daodejing* (Guodian & Mawangdui)
+- [docs/02-advaita-and-the-reins.md](docs/02-advaita-and-the-reins.md): Engelstalige verdieping over Advaita Vedanta, de Upanishads, de oneindige mind en de twee wagens
+- [docs/03-the-council-of-traditions.md](docs/03-the-council-of-traditions.md): Engelstalige verdieping over de raad van tradities (Boeddha, Nagarjuna, Abhinavagupta, soefisme, Eckhart, Plotinus, Nishida, Buber)
+- [docs/04-daily-practice-and-litmus-test.md](docs/04-daily-practice-and-litmus-test.md): Engelstalige verdieping over dagelijkse praktijk, De Avond van het Onvoorziene en het dertigdagen-logboek
+- [docs/05-the-unfinished-horizon.md](docs/05-the-unfinished-horizon.md): Engelstalige verdieping over open bouwen, technologie en natuur die één worden, en de slotscène van de stilte
 - [LICENSE](LICENSE): CC0 1.0 Universal (Publiek Domein)
 
 ---

@@ -27,7 +27,7 @@ For a scientist, clinician, or engineer, this is a specification whose very firs
 
 ## 2. The prior of accumulation: "value equals inventory"
 
-**Mawangdui Silk Texts A & B, Chapter 11:**
+**Mawangdui Silk Texts A & B (standard reconstruction), Chapter 11:**
 
 > 卅輻同一轂，當其無，有車之用也……故有之以為利，無之以為用。
 >
@@ -41,13 +41,13 @@ Emptiness in the *Daodejing* is not a blank trance. It is the open capacity that
 
 ## 3. The prior of endless addition: "growth always means adding more"
 
-**Guodian Bamboo Slip B, Chapter 48 (c. 300 BCE):**
+**Guodian Laozi B, Chapter 48 (c. 300 BCE):**
 
 > 學者日益，為道者日損。損之或損，以至亡為也。
 >
 > *Those who learn add day by day. Those who walk the Way subtract day by day. Subtract and subtract again, until non-coercive action (*wu wei*) is reached.*
 
-In Mawangdui Silk Text B, the parallel phrase reads **聞道者日損**: *those who hear the Way subtract day by day.* Western self-development knows only one ledger: accumulate skills, insights, habits, metrics, and even spiritual achievements. Chapter 48 does not ban learning. It reveals a second ledger that works exclusively by subtraction.
+In Mawangdui Silk Text B, the parallel phrase is normalised as **聞道者日損**: *those who hear the Way subtract day by day.* Western self-development knows only one ledger: accumulate skills, insights, habits, metrics, and even spiritual achievements. Chapter 48 does not ban learning. It reveals a second ledger that works exclusively by subtraction.
 
 What do you subtract? The compulsion to take every passing thought seriously. The reflex to fix every uncomfortable mood within sixty seconds. The habit of inserting yourself into processes that work better without your interference.
 
@@ -57,7 +57,7 @@ What do you subtract? The compulsion to take every passing thought seriously. Th
 
 Two more early bamboo readings from **Guodian A** sharpen the instrument further:
 
-- **Chapter 16:** **至虛，恆也。守中，篤也。萬物方作，居以須復也。** (*Attain emptiness: that is constancy. Guard the centre: that is steadfastness. While the myriad things arise together, dwell in readiness for their return.*) Notice **守中** ("guard the centre"), which later standard editions smoothed into **守靜** ("guard stillness"). To guard the centre is to stay anchored in the empty hub right in the middle of motion.
+- **Chapter 16:** **至虛，恆也。守中，篤也。萬物方作，居以須復也。** (*Attain emptiness: that is constancy. Guard the centre: that is steadfastness. While the myriad things arise together, dwell in readiness for their return.*) Notice the early variant **守中** ("guard the centre"), alongside the later standard variant **守靜** ("guard stillness"). To guard the centre is to stay anchored in the empty hub right in the middle of motion.
 - **Chapter 37:** **道恆亡為也，侯王能守之，而萬物將自化。** (*The Way is constantly without coercive action; if rulers can guard this, the myriad things will transform of themselves.*) Paired with **樸** (*pu*, the uncarved block), this teaches builders, leaders, and engineers to read the grain of wood, teams, and ecosystems before forcing a shape onto them.
 
 ---

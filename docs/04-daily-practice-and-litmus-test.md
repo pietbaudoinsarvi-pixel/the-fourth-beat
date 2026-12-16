@@ -56,22 +56,22 @@ Gather once a week in any shared workshop, studio, living room, or kitchen aroun
 
 ---
 
-## 4. The 30-day falsification test: The Return (De Terugkeer)
+## 4. The 30-day practical test: The Return (De Terugkeer)
 
-Copy this log into your own notebook or fork this file. Do not grade yourself.
+Copy this log into your own notebook or fork this file. Do not grade yourself: ask your witness to observe both Day 1 and Day 30 (across four weekly occurrences).
 
-- **Chosen weekly disruption** (the recurring moment that reliably pulls you out of your hands and out of your face): `____________________`
+- **Chosen weekly disruption** (the recurring moment that reliably pulls you out of your hands and out of the room): `____________________`
 - **Trusted witness** (someone who experiences you directly during or right after that moment): `____________________`
-- **Baseline (Day 1):** How long before your attention genuinely returns to your hands and to the person opposite you? `____________________`
-- **Day 30 measurement (judged by the witness, not by you):** `____________________`
+- **Baseline (Day 1, judged by the witness):** How long before your attention genuinely returns to your hands and to the person opposite you? `____________________`
+- **Day 30 observation (judged by the same witness):** `____________________`
 
 **Reading the result:**
-- **Shorter, and the witness feels genuine warmth and presence:** the practice is working.
-- **No shorter:** it did not work for you; report that honestly and drop what failed.
+- **Shorter, and the witness feels genuine warmth and presence:** a real sign of progress.
+- **No shorter:** it did not help you; report that honestly and drop what failed.
 - **Shorter, but colder or more detached:** **FAILED.** Numbness is not freedom.
 
 ---
 
 ## 5. Clinical safety note
 
-The Fourth Beat is a philosophical and practical discipline, never a substitute for medical or clinical care. If you or someone near you faces acute psychosis, severe trauma, or suicidality, seek qualified professional help immediately. Contemplative practice itself can produce adverse effects such as depersonalisation or destabilisation; stop and seek grounded support if those arise.
+The Fourth Beat is a philosophical and practical discipline, never a substitute for medical or clinical care. If any exercise triggers distress or destabilisation, stop immediately. If you or someone near you faces acute psychosis, severe trauma, or suicidality, seek qualified professional help immediately or contact local emergency services. Contemplative practice itself can produce documented adverse effects such as depersonalisation (Lindahl et al., 2017, PMID 28542181).

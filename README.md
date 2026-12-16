@@ -38,9 +38,9 @@ The name holds three worlds at once:
 2. **Music and craft**, where an unplayed beat carries the space that makes rhythm alive.
 3. **The *Mandukya Upanishad*'s *turiya***, literally "the Fourth": the open awareness that underlies waking, dreaming, and deep sleep, which you eventually discover was present during beat one, beat two, beat three, the silence, and your moving hand.
 
-India calls philosophy *darshana*, seeing. The West became the civilisation of the hand: *manus*, manufacture, engineering, science, open building. For centuries, Eastern contemplation risked seeing clearly while neglecting the world, and Western action risked building vast power with blind hands driven by fear, status, and scarcity. The Fourth Beat brings seeing and the hand back into one movement.
+India calls philosophy *darshana*, seeing. The West became the civilisation of the hand: *manus*, craft, engineering, science, open building. For centuries, Eastern contemplation risked seeing clearly while neglecting the world, and Western action risked building vast power with blind hands driven by fear, status, and scarcity. The Fourth Beat brings seeing and the hand back into one movement.
 
-It is not a secret ancient lineage pretending to be five thousand years old. It is an open 2026 synthesis standing on the shoulders of **Advaita Vedanta and the Upanishads** (carrying special weight as the touchstone of awareness), the **earliest Chinese *Daodejing*** (Guodian bamboo slips c. 300 BCE and Mawangdui silk manuscripts before 168 BCE, acting as a razor to destroy predictive priors), and the vital mutual corrections of **Buddhism and Nagarjuna**, **Kashmiri Shaivism (Abhinavagupta)**, **Sufism (Rumi, Attar, Ibn Arabi)**, **Christian mysticism (Meister Eckhart, Jesus)**, **Plotinus**, **Kitaro Nishida**, and **Martin Buber**.
+It is not a secret ancient lineage pretending to be five thousand years old. It is an open 2026 synthesis standing on the shoulders of **Advaita Vedanta and the Upanishads** (carrying special weight as the touchstone of awareness), the **earliest manuscripts of the *Daodejing*** (Guodian bamboo slips c. 300 BCE and Mawangdui silk manuscripts before 168 BCE, acting as a razor to destroy predictive priors), and the vital mutual corrections of **Buddhism and Nagarjuna**, **Kashmiri Shaivism (Abhinavagupta)**, **Sufism (Rumi, Attar, Ibn Arabi)**, **Christian mysticism (Meister Eckhart, Jesus)**, **Plotinus**, **Kitaro Nishida**, and **Martin Buber**.
 
 ---
 
@@ -57,7 +57,7 @@ It is not a secret ancient lineage pretending to be five thousand years old. It 
 
 ## One golden rule and three inviolable freedoms
 
-Combining mystical clarity, sharp intellect, and modern technology creates the most dangerous trap of all: a cosmic spiritual ego. To guard against it, four lines are non-negotiable:
+Combining mystical certainty, sharp intellect, and modern technology creates the most dangerous trap of all: a cosmic spiritual ego. To guard against it, four lines are non-negotiable:
 
 - **The Golden Rule:** Whoever says we are one must listen twice as carefully when the other says no.
 - **Freedom 1: The freedom to doubt.** Even the deepest metaphysical claims of this repository may be tested, disputed, rewritten, or rejected.
@@ -66,24 +66,24 @@ Combining mystical clarity, sharp intellect, and modern technology creates the m
 
 ---
 
-## The falsification test: The Return
+## The practical test: The Return
 
 Because the mind can manufacture any self-report of enlightenment, The Fourth Beat puts its test outside your head:
 
-1. Pick the weekly moment that reliably knocks you out of your hands and out of your face (a tense review, an angry client, red numbers).
-2. Notice how long it takes before your attention genuinely returns to your work and to the human being across from you.
-3. Practise for thirty days and measure again.
-4. Let the other person judge, not you.
+1. Pick the weekly moment that reliably pulls you out of your hands and out of the room (a tense review, an angry client, red numbers).
+2. Ask someone who experiences you directly to note how long it takes before your attention genuinely returns to your work and to the human being across from you (Day 1 baseline).
+3. Practise for thirty days (four weekly observations) and ask that same witness to observe again.
+4. Let the other person judge both Day 1 and Day 30, not you.
 
-- **Shorter, and they feel your warmth:** it is working.
-- **No shorter:** it did not work for you; say so openly.
+- **Shorter, and they feel your warmth:** a real sign of progress.
+- **No shorter:** it did not help you; say so openly.
 - **Shorter, but colder:** failed, because numbness is not freedom.
 
 ---
 
 ## Clinical safety and honesty
 
-This repository is a philosophical and contemplative craft, not medical or psychological treatment. Acute psychosis, severe trauma, or suicidality require timely professional care. Meditation and contemplative practice also carry documented adverse effects, including depersonalisation and distress (Lindahl et al., 2017). Putting clinical diagnostics back in their rightful, modest seat never means neglecting real human care.
+This repository is a philosophical and contemplative craft, not medical or psychological treatment. If any exercise triggers distress or destabilisation, stop immediately. In acute crisis, psychosis, severe trauma, or suicidality, seek immediate professional care or contact local emergency services. Meditation and contemplative practice also carry documented adverse effects, including depersonalisation and distress (Lindahl et al., 2017, PMID 28542181). Putting clinical diagnostics back in their rightful, modest seat never means neglecting real human care.
 
 ---
 
