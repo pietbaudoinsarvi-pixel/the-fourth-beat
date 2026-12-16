@@ -12,6 +12,10 @@ Here **Advaita Vedanta and the Upanishads** carry special weight as the touchsto
 
 ## 1. The infinite mind and the mirror corridor
 
+![The Mirror Corridor: a lone figure inside an infinite corridor of facing antique mirrors raising their right hand into golden light while every reflection follows in unison](../assets/05-the-mirror-corridor.jpg)
+
+*The Mirror Corridor (AI-generated oil study, CC0 1.0): every mirror follows the raised hand; not a single mirror ever moved it.*
+
 Most modern psychology treats the mind as a bounded object you are identical with, and tries to repair suffering from inside the mind by analysing, labelling, and editing mental states.
 
 That strategy hits a structural wall because **the mind is infinite in its potential and its forms**. For any thought, the mind can generate a second thought about that thought:
@@ -31,6 +35,10 @@ The crux is **disidentification from the mind**. The infinite plasticity that tr
 ---
 
 ## 2. The first chariot: Katha Upanishad 1.3.3 to 1.3.9
+
+![The Two Chariots: a bronze chariot pulled by spirited horses across a twilight plain with a focused driver holding light golden reins and a serene luminous owner sitting calmly behind as the road dissolves into golden light](../assets/06-the-two-chariots.jpg)
+
+*The Two Chariots (AI-generated oil study after Katha 1.3 and Brihadaranyaka 4.3.10, CC0 1.0): the owner never clutches the leather; behind the driver sits stillness, and the road itself opens into lucid light.*
 
 In the *Katha Upanishad*, young Naciketas waits three nights on the doorstep of Death and refuses wealth, kingdoms, and long life in exchange for knowing what does not die. Death answers with one of the cleanest architectures of consciousness ever written:
 

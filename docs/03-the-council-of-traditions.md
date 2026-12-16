@@ -36,6 +36,10 @@ Even the *Isha Upanishad* (verse 9) already warned that those who worship only i
 
 ## 3. Abhinavagupta and Kashmiri Shaivism: emotion as creative power
 
+![The Fleeing Deer: a wild deer leaping mid-stride across misty Kashmiri twilight grass, looking poignantly back over its shoulder with green grass falling from its mouth](../assets/07-the-fleeing-deer.jpg)
+
+*The Fleeing Deer (AI-generated oil study after Kalidasa and Abhinavagupta, CC0 1.0): what is fear, once it is no longer about you?*
+
 In fifth-century Sanskrit drama (*Shakuntala* 1.7), a deer flees a royal chariot with its neck twisted back in terror and half-chewed grass falling from its open mouth. Five hundred years later in Kashmir, **Abhinavagupta** analyses that verse to ask why a spectator's heart can race with terror when nothing is hunting the spectator:
 
 *What is fear, once it is no longer about you?*
@@ -58,6 +62,10 @@ When personal survival panic loosens, terror transforms into *bhayanaka rasa*, l
 ---
 
 ## 5. Martin Buber and Jesus: the irreducible human in the other chair
+
+![The Other Chair: two simple wooden armchairs facing each other across warm morning sunlight and glowing dust motes in a quiet room](../assets/08-the-other-chair.jpg)
+
+*The Other Chair (AI-generated oil study after Martin Buber, CC0 1.0): I possess nothing but the everyday out of which I am never taken.*
 
 One forenoon, after a morning of intense religious enthusiasm, **Martin Buber** received a young visitor he did not know. Buber was polite and answered every spoken question, yet missed the desperate unspoken question underneath because part of him was still lingering in his morning rapture. Soon afterward, he learned the young man had gone to the front and died in the war. Buber never trusted solitary mystical highs again: *"I have given up the 'religious' which is nothing but the exception, extraction, exaltation, ecstasy; or it has given me up. I possess nothing but the everyday out of which I am never taken."*
 

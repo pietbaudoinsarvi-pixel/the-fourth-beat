@@ -54,9 +54,9 @@ It is not a secret ancient lineage pretending to be five thousand years old. It 
 
 ## Five movements (and a sixth in silence)
 
-![The Empty Hub: slender ink and bronze spokes converging around a completely empty luminous centre on handmade Xuan paper](assets/02-the-empty-hub.jpg)
+![The Five Movements: an illuminated visual compass on parchment with an empty golden centre ringed by five emblems for hearing, resting, choosing, making, and meeting](assets/09-the-five-movements.jpg)
 
-*The Empty Hub (AI-generated sumi-ink study after Mawangdui Daodejing chapter 11, CC0 1.0): thirty spokes share one hub, and where it is empty lies the use of the wheel.*
+*The Five Movements (AI-generated illuminated visual compass, CC0 1.0): read clockwise from the top around the empty hub: falling leaf (Hear / subtract), still rippled pond (Rest), light hands holding a golden thread (Choose), raw clay and brass compass (Make), and two facing tea bowls (Meet).*
 
 1. **Hear (損, subtracting the prior).** Catch what your mind adds to reality before reality arrives. Subtract one assumption each day (Guodian *Daodejing* ch. 48; Nagarjuna MMK 13.8). Refuse to carry even "I am pure awareness" out the door as a badge.
 2. **Rest (至虛 · *turiya*, guarding the empty hub).** Rest in the open awareness in which thoughts, sounds, and feelings appear, like the hollow hub of a wheel (Mawangdui *Daodejing* ch. 11; Guodian ch. 16; *Mandukya Upanishad* v. 7; Eckhart's colourless eye).
@@ -68,6 +68,10 @@ It is not a secret ancient lineage pretending to be five thousand years old. It 
 ---
 
 ## One golden rule and three inviolable freedoms
+
+![The Other Chair: two simple wooden armchairs facing each other across warm morning window light and glowing dust motes in a quiet room](assets/08-the-other-chair.jpg)
+
+*The Other Chair (AI-generated oil study after Martin Buber, CC0 1.0): unity is tested in the open light between two real chairs, never alone on a mountaintop.*
 
 Combining mystical certainty, sharp intellect, and modern technology creates the most dangerous trap of all: a cosmic spiritual ego. To guard against it, four lines are non-negotiable:
 
@@ -101,13 +105,18 @@ This repository is a philosophical and contemplative craft, not medical or psych
 
 ## Inside this repository
 
+![The Open Workshop: a sunlit timber and stone studio where potted herbs, a clay vessel in progress, chisels, a botanical sketchbook, a brass microscope, a glass acoustic instrument, and a grand piano share one space](assets/10-the-open-workshop.jpg)
+
+*The Open Workshop (AI-generated oil study, CC0 1.0): where art, science, craft, technology, and living nature share the same workbench.*
+
 ![What Silence Can Build: a weathered oak dinner table lit by a single warm candle surrounded by wooden chairs beside a twilight window](assets/04-what-silence-can-build.jpg)
 
 *What Silence Can Build (AI-generated Dutch chiaroscuro study for chapter 05, CC0 1.0): the open wooden table where technology steps back so human silence and laughter can breathe.*
 
 - [README.nl.md](README.nl.md): Complete Dutch overview (*De Vierde Tel*)
-- [index.html](index.html): Standalone bilingual (English / Nederlands) reading edition with all four artworks, ready for browsers and GitHub Pages
-- [assets/](assets/): Four AI-generated museum-style artworks created for this repository (all CC0 1.0 Public Domain)
+- [index.html](index.html): Standalone bilingual (English / Nederlands) reading edition with the full gallery of ten artworks, ready for browsers and GitHub Pages
+- [assets/](assets/): Ten cohesive AI-generated museum-style artworks created for this repository (all CC0 1.0 Public Domain):
+  - `01-the-fourth-beat.jpg` (the open fourth space), `02-the-empty-hub.jpg` (*Daodejing* ch. 11), `03-the-seeing-hand.jpg` (East meets West), `04-what-silence-can-build.jpg` (the table of silence), `05-the-mirror-corridor.jpg` (infinite mind reversal), `06-the-two-chariots.jpg` (*Katha* & *Brihadaranyaka*), `07-the-fleeing-deer.jpg` (Abhinavagupta's *rasa*), `08-the-other-chair.jpg` (Buber's *I and Thou*), `09-the-five-movements.jpg` (the five-movement visual compass), and `10-the-open-workshop.jpg` (the shared workshop of science, art, and nature).
 - [docs/01-destroying-priors-daodejing.md](docs/01-destroying-priors-daodejing.md): The earliest Chinese *Daodejing* (Guodian & Mawangdui) as a destroyer of priors
 - [docs/02-advaita-and-the-reins.md](docs/02-advaita-and-the-reins.md): Advaita Vedanta, the Upanishads, the infinite mind, and the two chariots
 - [docs/03-the-council-of-traditions.md](docs/03-the-council-of-traditions.md): Where the Upanishads meet their mirrors (Buddha, Nagarjuna, Abhinavagupta, Sufism, Eckhart, Plotinus, Nishida, Buber)

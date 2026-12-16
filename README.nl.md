@@ -54,9 +54,9 @@ Zij is geen geheime oertraditie die doet alsof ze vijfduizend jaar oud is. Zij i
 
 ## Vijf bewegingen (en een zesde in stilte)
 
-![De Lege Naaf: fijne inkt- en bronzen spaken rond een volkomen leeg lichtend midden op handgeschept Xuan-papier](assets/02-the-empty-hub.jpg)
+![De Vijf Bewegingen: een verlucht visueel kompas op perkament met een leeg gouden midden omringd door vijf emblemen voor horen, rusten, kiezen, scheppen en ontmoeten](assets/09-the-five-movements.jpg)
 
-*De Lege Naaf (met AI gegenereerde inktstudie naar Mawangdui Daodejing hoofdstuk 11, CC0 1.0): dertig spaken delen één naaf, en waar zij leeg is ligt het nut van het wiel.*
+*De Vijf Bewegingen (met AI gegenereerd visueel kompas, CC0 1.0): lees met de klok mee vanaf boven rond de lege naaf: vallend herfstblad (Hoor / aftrekken), stille vijver met rimpeling (Rust), lichte handen rond een gouden draad (Kies), ruwe klei met messing passer (Schep) en twee aardewerken theekommen tegenover elkaar (Ontmoet).*
 
 1. **Hoor (損, de prior aftrekken).** Betrap wat je geest aan de werkelijkheid toevoegt voordat die er is. Trek elke dag één vanzelfsprekendheid af (Guodian *Daodejing* hst. 48; Nagarjuna MMK 13.8). Weiger zelfs de conclusie "ik ben zuiver bewustzijn" als trofee mee de dag in te nemen.
 2. **Rust (至虛 · *turiya*, de lege naaf bewaken).** Rust in het open gewaarzijn waarin gedachten, geluiden en gevoelens verschijnen, zoals de holle naaf van een wiel (Mawangdui *Daodejing* hst. 11; Guodian hst. 16; *Mandukya Upanishad* v. 7; Eckharts kleurloze oog).
@@ -68,6 +68,10 @@ Zij is geen geheime oertraditie die doet alsof ze vijfduizend jaar oud is. Zij i
 ---
 
 ## Eén gouden regel en drie onaantastbare vrijheden
+
+![De Andere Stoel: twee eenvoudige houten armstoelen tegenover elkaar in warm ochtendlicht met oplichtend stof in een stille kamer](assets/08-the-other-chair.jpg)
+
+*De Andere Stoel (met AI gegenereerde olieverfstudie naar Martin Buber, CC0 1.0): eenheid wordt getoetst in het open licht tussen twee echte stoelen, nooit alleen op een bergtop.*
 
 Mystieke zekerheid, scherp intellect en moderne technologie vormen samen de gevaarlijkste valkuil die bestaat: een kosmisch spiritueel ego. Daarom liggen vier grenzen vast:
 
@@ -101,13 +105,18 @@ Deze repository is een filosofisch en contemplatief ambacht, geen medische of ps
 
 ## In deze repository
 
+![De Open Werkplaats: een zonovergoten atelier van hout en steen waar kruiden, een kleivat in wording, beitels, een schetsboek, een messing microscoop, een glazen klankinstrument en een vleugel één ruimte delen](assets/10-the-open-workshop.jpg)
+
+*De Open Werkplaats (met AI gegenereerde olieverfstudie, CC0 1.0): waar kunst, wetenschap, ambacht, technologie en levende natuur dezelfde werkbank delen.*
+
 ![Wat stilte kan bouwen: een verweerde eiken eettafel verlicht door één warme kaars met houten stoelen bij een schemerend raam](assets/04-what-silence-can-build.jpg)
 
 *Wat stilte kan bouwen (met AI gegenereerde Hollandse clair-obscurstudie voor hoofdstuk 05, CC0 1.0): de lange houten tafel waar techniek een stap terug doet zodat menselijke stilte en lachen kunnen ademen.*
 
 - [README.md](README.md): Volledig Engels overzicht (*The Fourth Beat*)
-- [index.html](index.html): Zelfstandige tweetalige (Engels / Nederlands) leeseditie met alle vier de kunstwerken, direct klaar voor browsers en GitHub Pages
-- [assets/](assets/): Vier met AI gegenereerde kunstwerken gemaakt voor deze repository (allemaal CC0 1.0 Publiek Domein)
+- [index.html](index.html): Zelfstandige tweetalige (Engels / Nederlands) leeseditie met de volledige galerij van tien kunstwerken, direct klaar voor browsers en GitHub Pages
+- [assets/](assets/): Tien samenhangende met AI gegenereerde kunstwerken gemaakt voor deze repository (allemaal CC0 1.0 Publiek Domein):
+  - `01-the-fourth-beat.jpg` (de open vierde ruimte), `02-the-empty-hub.jpg` (*Daodejing* hst. 11), `03-the-seeing-hand.jpg` (Oost en West in één gebaar), `04-what-silence-can-build.jpg` (de tafel van de stilte), `05-the-mirror-corridor.jpg` (de spiegelgang van de oneindige mind), `06-the-two-chariots.jpg` (*Katha* & *Brihadaranyaka*), `07-the-fleeing-deer.jpg` (Abhinavagupta's *rasa*), `08-the-other-chair.jpg` (Bubers *Ik en Gij*), `09-the-five-movements.jpg` (het visuele kompas van de vijf bewegingen) en `10-the-open-workshop.jpg` (de gedeelde werkplaats van wetenschap, kunst en natuur).
 - [docs/01-destroying-priors-daodejing.md](docs/01-destroying-priors-daodejing.md): Engelstalige verdieping over de oudste handschriften van de *Daodejing* (Guodian & Mawangdui)
 - [docs/02-advaita-and-the-reins.md](docs/02-advaita-and-the-reins.md): Engelstalige verdieping over Advaita Vedanta, de Upanishads, de oneindige mind en de twee wagens
 - [docs/03-the-council-of-traditions.md](docs/03-the-council-of-traditions.md): Engelstalige verdieping over de raad van tradities (Boeddha, Nagarjuna, Abhinavagupta, soefisme, Eckhart, Plotinus, Nishida, Buber)

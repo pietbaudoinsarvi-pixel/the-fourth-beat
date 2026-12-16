@@ -16,6 +16,10 @@ A mysticism that only works inside a quiet room has not yet met Tuesday morning.
 
 ## 2. The five daily movements (and the sixth in silence)
 
+![The Five Movements: an illuminated visual compass on warm parchment with an empty circular centre surrounded by five painted emblems for hearing, resting, choosing, making, and meeting](../assets/09-the-five-movements.jpg)
+
+*The Five Movements (AI-generated visual compass, CC0 1.0): clockwise from the top around the empty hub: falling leaf (Hear), rippled mirror-pond (Rest), light hands with a golden thread (Choose), raw clay and brass compass (Make), and two warm tea bowls (Meet).*
+
 ### I. Hear (損 · Subtracting the prior)
 - **Before the first screen (90 seconds):** Notice the first three thoughts that arrive. Label each simply: *there is the thought that...*
 - **The evening subtraction ledger:** Write down not what you added today, but **one assumption you dropped today** (Guodian *Daodejing* ch. 48).
@@ -47,6 +51,10 @@ A mysticism that only works inside a quiet room has not yet met Tuesday morning.
 ---
 
 ## 3. The weekly culture: The Evening of the Unforeseen (Handover as Ritual)
+
+![The Open Workshop: a sunlit timber and stone studio with herbs, sculpted clay, wood chisels, an open sketchbook, a brass microscope, a glass acoustic instrument, and a grand piano](../assets/10-the-open-workshop.jpg)
+
+*The Open Workshop (AI-generated oil study, CC0 1.0): pianos, microscopes, chisels, clay, gardens, and open code sharing one roof.*
 
 Gather once a week in any shared workshop, studio, living room, or kitchen around one real object, piece of code, composition, design, or unresolved human question already in use:
 
