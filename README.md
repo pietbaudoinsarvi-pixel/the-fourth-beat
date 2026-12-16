@@ -131,6 +131,7 @@ This repository is a philosophical and contemplative craft, not medical or psych
 - [docs/04-daily-practice-and-litmus-test.md](docs/04-daily-practice-and-litmus-test.md): Daily craft, The Evening of the Unforeseen, and the 30-day Return log
 - [docs/05-the-unfinished-horizon.md](docs/05-the-unfinished-horizon.md): Open building, technology and nature becoming one, and the closing scene of silence
 - [docs/06-vrittis-karma-avidya-and-krishnamurti.md](docs/06-vrittis-karma-avidya-and-krishnamurti.md): **The Universe of Vrittis**, Brahman and deep time, *The Groove* (Sadhguru's karma & free will from consciousness), *The Narrowing* (*avidya*), Jiddu Krishnamurti, natural human healing, and what this means for the Western mind and the unawakened soul
+- [docs/07-all-upanishads-western-reckoning.md](docs/07-all-upanishads-western-reckoning.md): **All Thirteen Principal Upanishads (and the 108 Canon)**: a complete reckoning with the Western framework, intentions as high-energy *vrittis*, and concrete Tuesday-morning shifts
 - [LICENSE](LICENSE): CC0 1.0 Universal (Public Domain Dedication)
 
 ---

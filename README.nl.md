@@ -131,6 +131,7 @@ Deze repository is een filosofisch en contemplatief ambacht, geen medische of ps
 - [docs/04-daily-practice-and-litmus-test.md](docs/04-daily-practice-and-litmus-test.md): Engelstalige verdieping over dagelijkse praktijk, De Avond van het Onvoorziene en het dertigdagen-logboek
 - [docs/05-the-unfinished-horizon.md](docs/05-the-unfinished-horizon.md): Engelstalige verdieping over open bouwen, technologie en natuur die één worden, en de slotscène van de stilte
 - [docs/06-vrittis-karma-avidya-and-krishnamurti.md](docs/06-vrittis-karma-avidya-and-krishnamurti.md): **Het universum van vritti's**, Brahman en diepe tijd, *De Groef* (Sadhguru's karmaleer & vrije wil vanuit bewustzijn), *De Vernauwing* (*avidya*), Jiddu Krishnamurti, natuurlijk herstel en wat dit betekent voor de westerse mens en de nog niet verlichte ziel (EN)
+- [docs/07-all-upanishads-western-reckoning.md](docs/07-all-upanishads-western-reckoning.md): **Alle dertien hoofd-Upanishads (en de 108-canon)**: volledige afrekening met ons westerse framework, intenties als hoogenergetische *vritti's* en concrete dinsdagochtend-omkeringen (EN)
 - [LICENSE](LICENSE): CC0 1.0 Universal (Publiek Domein)
 
 ---
