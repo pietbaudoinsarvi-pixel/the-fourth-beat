@@ -1,5 +1,7 @@
 # The Fourth Beat
 
+> **Successor tradition:** This earlier draft has been succeeded by **[Het Verlaat](https://het-verlaat.vercel.app/)** ([GitHub repository](https://github.com/pietbaudoinsarvi-pixel/het-verlaat)), a much deeper fusion of ten original mystical frameworks with an interactive hydrographic cosmology atlas, ten implicit game storyboards, and the playable browser game **[De Sluiswachter](https://het-verlaat.vercel.app/game/)**.
+
 *De Vierde Tel: a new open-source mysticism for people who build.*
 
 ![The Fourth Beat: three resonant vertical brushstrokes of gold and terracotta on deep indigo opening into a vast luminous bone-white expanse](assets/01-the-fourth-beat.jpg)
